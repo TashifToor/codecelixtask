@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CodeCelix — Landing Page</title>
+    <!-- Tailwind CDN (no external fonts for better performance) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <meta name="description" content="Modern, responsive landing page for CodeCelix with pricing, FAQ, and contact form." />
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800 antialiased">
+    <!-- Top Nav -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b">
+        <nav class="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between">
+            <a href="#" class="font-extrabold text-xl tracking-tight">CodeCelix</a>
+            <div class="hidden md:flex items-center gap-6">
+                <a href="#features" class="hover:text-blue-600 focus:outline-none focus:ring">Features</a>
+                <a href="#pricing" class="hover:text-blue-600 focus:outline-none focus:ring">Pricing</a>
+                <a href="#faq" class="hover:text-blue-600 focus:outline-none focus:ring">FAQ</a>
+                <a href="#contact" class="hover:text-blue-600 focus:outline-none focus:ring">Contact</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 focus:outline-none focus:ring">Get in Touch</a>
+            </div>
+            <!-- Mobile anchor -->
+            <a href="#contact" class="md:hidden px-3 py-2 rounded-lg bg-blue-600 text-white font-semibold focus:outline-none focus:ring">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+        <div class="mx-auto max-w-6xl px-4 py-20 text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">
+                Welcome to CodeCelix
+            </h1>
+            <p class="text-lg md:text-xl opacity-95 mb-6">
+                Modern, blazing-fast landing pages—built the right way.
+            </p>
+            <div class="flex items-center justify-center gap-3">
+                <a href="#contact" class="px-6 py-3 bg-white text-blue-700 rounded-lg font-semibold hover:bg-gray-100 focus:outline-none focus:ring">
+          Get in Touch
+        </a>
+                <a href="#features" class="px-6 py-3 border border-white/70 rounded-lg font-semibold hover:bg-white/10 focus:outline-none focus:ring">
+          Learn More
+        </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-16">
+        <div class="mx-auto max-w-6xl px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Features</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+                Everything you need to ship a clean, responsive site quickly.
+            </p>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="rounded-2xl bg-white p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg mb-2">Responsive by Default</h3>
+                    <p class="text-gray-600">Mobile-first layout that adapts beautifully to any screen size.</p>
+                </div>
+                <div class="rounded-2xl bg-white p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg mb-2">Accessible</h3>
+                    <p class="text-gray-600">Semantic HTML and focus styles to support all users.</p>
+                </div>
+                <div class="rounded-2xl bg-white p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg mb-2">Fast</h3>
+                    <p class="text-gray-600">No heavy assets or fonts—great Core Web Vitals out of the box.</p>
+                </div>
+                <div class="rounded-2xl bg-white p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg mb-2">Easy Theming</h3>
+                    <p class="text-gray-600">Tweak colors and spacing via utility classes in minutes.</p>
+                </div>
+                <div class="rounded-2xl bg-white p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg mb-2">Clean Components</h3>
+                    <p class="text-gray-600">Cards, sections, and CTAs that look good everywhere.</p>
+                </div>
+                <div class="rounded-2xl bg-white p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg mb-2">Zero Build</h3>
+                    <p class="text-gray-600">CDN Tailwind—just one file, deploy instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="mx-auto max-w-6xl px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Pricing</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+                Simple, transparent plans. Upgrade anytime.
+            </p>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Starter -->
+                <div class="rounded-2xl border shadow-sm p-6 flex flex-col">
+                    <h3 class="font-semibold text-xl mb-1">Starter</h3>
+                    <p class="text-gray-600 mb-4">For small projects</p>
+                    <div class="text-4xl font-extrabold mb-4">$0</div>
+                    <ul class="text-gray-700 space-y-2 mb-6">
+                        <li>✓ 1 page</li>
+                        <li>✓ Email support</li>
+                        <li>✓ Basic SEO</li>
+                    </ul>
+                    <a href="#contact" class="mt-auto inline-block text-center px-4 py-2 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 focus:outline-none focus:ring">Choose</a>
+                </div>
+                <!-- Pro -->
+                <div class="rounded-2xl border-2 border-blue-600 shadow p-6 flex flex-col bg-blue-50">
+                    <h3 class="font-semibold text-xl mb-1">Pro</h3>
+                    <p class="text-gray-700 mb-4">Most popular</p>
+                    <div class="text-4xl font-extrabold mb-4">$29</div>
+                    <ul class="text-gray-800 space-y-2 mb-6">
+                        <li>✓ 5 pages</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Analytics ready</li>
+                    </ul>
+                    <a href="#contact" class="mt-auto inline-block text-center px-4 py-2 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 focus:outline-none focus:ring">Choose</a>
+                </div>
+                <!-- Business -->
+                <div class="rounded-2xl border shadow-sm p-6 flex flex-col">
+                    <h3 class="font-semibold text-xl mb-1">Business</h3>
+                    <p class="text-gray-600 mb-4">For teams</p>
+                    <div class="text-4xl font-extrabold mb-4">$79</div>
+                    <ul class="text-gray-700 space-y-2 mb-6">
+                        <li>✓ Unlimited pages</li>
+                        <li>✓ SLA support</li>
+                        <li>✓ Custom components</li>
+                    </ul>
+                    <a href="#contact" class="mt-auto inline-block text-center px-4 py-2 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 focus:outline-none focus:ring">Choose</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-16">
+        <div class="mx-auto max-w-4xl px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">FAQ</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+                Quick answers to common questions.
+            </p>
+            <div class="space-y-4">
+                <details class="rounded-xl bg-white p-5 shadow-sm">
+                    <summary class="cursor-pointer font-semibold">Is this page fully responsive?</summary>
+                    <p class="mt-2 text-gray-600">Yes—built mobile-first with Tailwind utilities.</p>
+                </details>
+                <details class="rounded-xl bg-white p-5 shadow-sm">
+                    <summary class="cursor-pointer font-semibold">Do I need JavaScript for validation?</summary>
+                    <p class="mt-2 text-gray-600">No—this form uses native HTML5 validation (required, type, and pattern).</p>
+                </details>
+                <details class="rounded-xl bg-white p-5 shadow-sm">
+                    <summary class="cursor-pointer font-semibold">How’s the performance?</summary>
+                    <p class="mt-2 text-gray-600">No external fonts/images and a single CDN—optimized for mobile Lighthouse.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="mx-auto max-w-3xl px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Get in Touch</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-10">
+                Fill out the form and we’ll get back to you shortly.
+            </p>
+
+            <form class="rounded-2xl bg-gray-50 p-6 shadow-sm grid gap-5" action="#" method="post" novalidate aria-labelledby="contact-title">
+                <div>
+                    <label for="name" class="block font-medium mb-1">Name</label>
+                    <input id="name" name="name" type="text" required minlength="2" pattern="^[A-Za-z][A-Za-z\s'.-]{1,}$" placeholder="Your full name" class="w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring" aria-describedby="nameHelp" />
+                    <p id="nameHelp" class="mt-1 text-sm text-gray-500">Letters, spaces, apostrophes, periods, and dashes allowed.</p>
+                </div>
+
+                <div>
+                    <label for="email" class="block font-medium mb-1">Email</label>
+                    <input id="email" name="email" type="email" required placeholder="you@example.com" class="w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring" />
+                </div>
+
+                <div>
+                    <label for="message" class="block font-medium mb-1">Message</label>
+                    <textarea id="message" name="message" required minlength="10" rows="5" placeholder="How can we help?" class="w-full rounded-lg border px-4 py-3 focus:outline-none focus:ring resize-y"></textarea>
+                    <p class="mt-1 text-sm text-gray-500">Please include at least 10 characters.</p>
+                </div>
+
+                <button type="submit" class="justify-self-start px-6 py-3 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 focus:outline-none focus:ring">
+          Send Message
+        </button>
+
+                <!-- Note: server handling not included per requirements (frontend only) -->
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="mx-auto max-w-6xl px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-3">
+            <p>&copy; 2025 CodeCelix. All rights reserved.</p>
+            <div class="flex items-center gap-4 text-sm">
+                <a href="https://pk.linkedin.com/company/codecelix" target="_blank" class="hover:underline">Linkedin</a>
+                <a href="#twitter" class="hover:underline">Twitter</a>
+                <a href="https://github.com/codelix" target="_blank" class="hover:underline">Github</a>
+                <a href="https://www.instagram.com/p/DNXzeVkNZu5/" target="_blank" class="hover:underline">Intagram</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
